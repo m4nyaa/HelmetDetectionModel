@@ -186,7 +186,7 @@ Refer to the original dataset source for licensing and attribution information.
 - Deployment using cloud platforms.
 - Additional safety equipment detection.
 
-## You can try through the link: https://helmetdetectionmodel-km4ept73e4iu7njhwhyixt.streamlit.app/
+### You can try through the link: https://helmetdetectionmodel-km4ept73e4iu7njhwhyixt.streamlit.app/
 
 ## 🧘🏻‍♀️ Author
 
